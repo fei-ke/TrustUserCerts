@@ -1,6 +1,6 @@
 id=trust-user-certs
 name=Trust User Certificates
 version=v1.2
-versionCode=2
+versionCode=3
 author=Yufz
 description=This module adds all installed user certificates to the system trust store.
